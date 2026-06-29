@@ -1,0 +1,709 @@
+/* ═══════════════════════════════════════════════
+   newfile.css  –  Bus Traveller
+   Bootstrap 5 is loaded first; this file
+   adds custom styles and responsive overrides.
+═══════════════════════════════════════════════ */
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+/* ──────────────  NAVBAR  ────────────── */
+.navbar-brand {
+    font-size: 23px !important;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #007bff !important;
+}
+
+.button {
+    color: aliceblue;
+    background-color: #2887ff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.button:hover {
+    background-color: #024eab;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+/* ──────────────  HERO HEADER  ────────────── */
+#header {
+    background: url(images/bus2.png) center/cover no-repeat;
+    min-height: 85vh;
+    border-radius: 40px;
+    margin: 20px 10px 10px 10px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+#header .para {
+    padding: 2rem 1rem;
+    color: black;
+}
+
+#header h4 {
+    position: relative;
+    animation: moveUp 0.5s ease-in-out;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+}
+
+#header h1 {
+    font-size: clamp(2.2rem, 6vw, 70px);
+    margin-top: -10px;
+    position: relative;
+    animation: moveUp 0.7s ease-in-out;
+    color: black;
+}
+
+.book {
+    position: relative;
+    animation: moveUp 0.9s ease-in-out;
+    color: aliceblue;
+    background-color: #2887ff;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.book:hover {
+    background-color: #024eab;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+#cc {
+    padding-top: 20px;
+}
+
+/* ──────────────  ANIMATIONS  ────────────── */
+@keyframes moveUp {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.data {
+    position: relative;
+    animation: moveUp 0.5s ease-in-out;
+}
+
+.card1 {
+    position: relative;
+    animation: moveUp 0.7s ease-in-out;
+}
+
+.card2 {
+    position: relative;
+    animation: moveUp 0.9s ease-in-out;
+}
+
+.card3 {
+    position: relative;
+    animation: moveUp 1.2s ease-in-out;
+}
+
+.third {
+    position: relative;
+    animation: moveUp 0.5s ease-in-out;
+}
+
+/* ──────────────  POPULAR DESTINATIONS  ────────────── */
+#p {
+    font-size: clamp(1.8rem, 4vw, 45px);
+    margin-top: 60px;
+    font-weight: 700;
+}
+
+.dp {
+    color: grey;
+    margin-top: -10px;
+}
+
+.data {
+    margin-top: 60px;
+    padding: 0 1rem;
+}
+
+/* Cards */
+.cards {
+    margin-bottom: 60px;
+    margin-top: 60px;
+}
+
+.card1,
+.card2,
+.card3 {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+    background: #fff;
+}
+
+.card1:hover,
+.card2:hover,
+.card3:hover {
+    cursor: pointer;
+    transform: translateY(-20px);
+}
+
+.card1 img,
+.card2 img,
+.card3 img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 0 5px grey;
+}
+
+.card1 h3,
+.card2 h3,
+.card3 h3 {
+    margin: 0.8rem 0.6rem 0.3rem;
+    font-size: 1rem;
+}
+
+.card2 p,
+.card3 p {
+    color: grey;
+    margin-left: 0.6rem;
+    font-size: 0.88rem;
+}
+
+.d {
+    color: grey;
+    font-size: 0.88rem;
+}
+
+.rating-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background-color: #1976d2;
+    color: white;
+    font-size: 15px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin: 0.5rem 0.6rem;
+}
+
+
+/* ──────────────  FEATURES  ────────────── */
+.third h1 {
+    text-align: center;
+    margin: 40px 20px 10px;
+    font-size: clamp(1.6rem, 3.5vw, 40px);
+    color: #0a0a0a;
+    font-weight: 700;
+}
+
+.third p {
+    text-align: center;
+    color: #737373;
+    margin-top: -5px;
+}
+
+/* Feature flip cards */
+.border {
+    width: 100%;
+    min-height: 200px;
+    border-bottom-left-radius: 40px;
+    border-top-right-radius: 40px;
+    background: #f3f4f5;
+    transition: all 0.4s ease;
+    color: #000;
+    position: relative;
+    display: block;
+    margin: 0;
+    overflow: hidden;
+}
+
+.border .boxing {
+    opacity: 1;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    padding: 1.5rem;
+}
+
+.boxing i {
+    font-size: 30px;
+    color: #2887ff;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.border .boxing h3 {
+    font-size: 18px;
+}
+
+.border .text {
+    opacity: 0;
+    transition: all 0.4s ease;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    padding: 1.5rem;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    pointer-events: none;
+}
+
+.text h3 {
+    color: #ffffff;
+    font-size: 18px;
+    
+}
+
+.text i {
+    font-size: 22px;
+    color: white;
+    border: 2px solid white;
+    padding: 5px;
+    border-radius: 50px;
+    margin-top: 1rem;
+    display: inline-block;
+}
+
+.border p {
+    font-weight: lighter;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.border:hover .boxing {
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.border:hover .text {
+    opacity: 1;
+    transition-delay: 0.2s;
+    background-color: #007bff;
+    pointer-events: auto;
+}
+
+/* ──────────────  SHOWCASE  ────────────── */
+#container3 {
+    margin-top: 60px;
+    padding: 0 1rem;
+}
+
+#container3 .photo img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 0 5px black;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+/* Override Bootstrap col .text class */
+#container3 .col-lg-6.text {
+    padding: 1rem;
+}
+
+#container3 .text h1 {
+    font-size: clamp(1.8rem, 3.5vw, 40px);
+    margin-top: 1rem;
+}
+
+#container3 .text p {
+    color: grey;
+    margin-top: 1rem;
+}
+
+#llll {
+    padding-top: 40px;
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.bookabusnow {
+    background: url(images/untitled-design-23.webp) center/cover;
+    border-radius: 10px;
+    padding: 20px 60px;
+    text-decoration: none;
+    color: #090909;
+    font-size: 18px;
+    display: inline-block;
+}
+
+.bookabusnow:hover {
+    color: #0056b3;
+    border: 1px solid #0056b3;
+}
+
+/* ──────────────  STATS  ────────────── */
+.stats-container {
+    margin-bottom: 80px;
+    margin-top: 60px;
+}
+
+.stat-card {
+    background-color: #f6f7f9;
+    padding: 40px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 4px rgb(188, 188, 188);
+}
+
+.stat-card h1 {
+    font-size: clamp(2.5rem, 6vw, 70px);
+    color: #1e90ff;
+    margin: 0;
+    font-weight: bold;
+}
+
+.stat-card p {
+    font-size: 16px;
+    color: grey;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+/* ──────────────  TEMPLE TOURS  ────────────── */
+.container5 {
+    margin-bottom: 60px;
+}
+
+.container5 h1 {
+    text-align: center;
+    font-size: clamp(1.5rem, 3.5vw, 36px);
+    padding: 0 1rem;
+}
+
+.a {
+    text-align: center;
+    margin-top: -10px;
+    color: grey;
+}
+
+.all {
+    margin-top: 40px;
+}
+
+.qq1,
+.qq2,
+.qq3 {
+    text-align: center;
+    transition: box-shadow 0.2s ease, border-radius 0.2s ease;
+}
+
+.qq1:hover,
+.qq2:hover,
+.qq3:hover {
+    box-shadow: 0 0 4px grey;
+    border-radius: 15px;
+}
+
+.all i {
+    color: #007bff;
+    font-size: 30px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    background-color: #cce4ff;
+    border: 1px solid #cce4ff;
+    border-radius: 50px;
+    padding: 10px;
+    display: inline-block;
+}
+
+.qq1 h3,
+.qq2 h3,
+.qq3 h3 {
+    margin-top: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.qq1 p,
+.qq2 p,
+.qq3 p {
+    color: grey;
+    font-size: 0.9rem;
+}
+
+/* ──────────────  FOOTER  ────────────── */
+.footer {
+    background: #f3f4f6;
+    padding: 50px 0;
+}
+
+.foo {
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.ql {
+    font-weight: lighter;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.footer p {
+    color: grey;
+    line-height: 1.6;
+    font-size: medium;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin: 10px 0;
+}
+
+.footer ul li a {
+    text-decoration: none;
+    color: grey;
+    transition: 0.3s;
+}
+
+.footer ul li a:hover {
+    color: #007bff;
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 28px;
+    color: #007bff;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #0056b3;
+    color: #fff;
+    padding: 4px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    color: grey;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-info i {
+    color: grey;
+}
+
+.subscribe input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #090909;
+    border-radius: 6px;
+    height: 44px;
+    font-size: 1rem;
+}
+
+.subscribe input::placeholder {
+    font-size: medium;
+}
+
+.subscribe button {
+    width: 100%;
+    padding: 12px;
+    background: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.subscribe button:hover {
+    background: #0056b3;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    background: #f3f4f6;
+    border-top: 1px solid #ddd;
+    font-size: 14px;
+    color: grey;
+}
+
+.footer-bottom a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/* ════════════════════════════════════════════
+   RESPONSIVE OVERRIDES
+   (Bootstrap handles grid; these fix details)
+════════════════════════════════════════════ */
+
+/* Tablet  (< 992px) */
+@media (max-width: 991px) {
+    #header {
+        margin: 10px 6px;
+        border-radius: 24px;
+    }
+
+    #header h1 {
+        font-size: 2.8rem;
+    }
+
+    .bookabusnow {
+        padding: 16px 40px;
+        font-size: 16px;
+    }
+}
+
+/* Mobile  (< 768px) */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    #header {
+        min-height: 70vh;
+        border-radius: 18px;
+        margin: 8px 4px;
+    }
+
+    #header h1 {
+        font-size: 2rem;
+    }
+
+    #p {
+        margin-top: 30px;
+    }
+
+    .data {
+        margin-top: 30px;
+    }
+
+    /* Feature cards: always show text, disable flip on mobile */
+    .border .boxing {
+        display: none;
+    }
+
+    .border .text {
+        opacity: 1;
+        position: relative;
+        top: auto;
+        background-color: #007bff;
+        pointer-events: auto;
+        padding: 1.5rem;
+    }
+
+    .border:hover .text {
+        transform: none;
+    }
+
+    /* Showcase */
+    #container3 {
+        margin-top: 30px;
+    }
+
+    #container3 .photo img {
+        max-height: 280px;
+    }
+
+    #container3 .text h1 {
+        margin-top: 1.5rem;
+    }
+
+    /* Stats: keep as row (Bootstrap col-sm-4 handles it above 576) */
+    .stat-card {
+        padding: 24px 12px;
+    }
+
+    .stat-card h1 {
+        font-size: 2.5rem;
+    }
+
+    .bookabusnow {
+        padding: 14px 30px;
+        font-size: 15px;
+    }
+
+    .footer {
+        padding: 30px 0;
+    }
+}
+
+/* Small phones  (< 576px) */
+@media (max-width: 576px) {
+    #header {
+        min-height: 60vh;
+    }
+
+    #header h1 {
+        font-size: 1.8rem;
+    }
+
+    .book {
+        padding: 12px 22px;
+    }
+
+    /* Stats stack to single column */
+    .stat-card {
+        padding: 20px;
+    }
+
+    .stat-card h1 {
+        font-size: 2.2rem;
+    }
+
+    .container5 h1 {
+        font-size: 1.4rem;
+    }
+
+    .bookabusnow {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .subscribe input,
+    .subscribe button {
+        width: 100%;
+    }
+}
